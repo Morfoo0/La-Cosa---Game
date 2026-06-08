@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwoac4pyj8h5j"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ggasd"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxMesh" id="BoxMesh_m36na"]
+size = Vector3(20, 1, 20)
+
+[node name="Mapa" type="Node3D" unique_id=1289574261]
+
+[node name="piso" type="StaticBody3D" parent="." unique_id=1212215596]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="piso" unique_id=493981698]
+shape = SubResource("BoxShape3D_ggasd")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="piso" unique_id=32475510]
+mesh = SubResource("BoxMesh_m36na")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=28617566]

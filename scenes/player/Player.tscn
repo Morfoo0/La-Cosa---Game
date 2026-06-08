@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cwe7owmorcybi"]
+
+[ext_resource type="Script" uid="uid://b4v4wmtayvy4a" path="res://scripts/player/player_controller.gd" id="1_wr5hl"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_4kuee"]
+radius = 0.3
+height = 1.6
+
+[node name="Player" type="CharacterBody3D" unique_id=655833122]
+script = ExtResource("1_wr5hl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1837643377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.023827672, -0.017955542, 0.024418354)
+shape = SubResource("CapsuleShape3D_4kuee")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1077225900]
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1530839340]
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=243120383]
+
+[node name="HeadBob" type="Node3D" parent="." unique_id=1435444372]
+
+[node name="StepAudio" type="AudioStreamPlayer3D" parent="." unique_id=792422396]
