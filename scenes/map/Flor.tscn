@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cbhg4vv2koxqx"]
+
+[ext_resource type="Script" uid="uid://n0fvd6uxcsiu" path="res://scripts/objetos/flor.gd" id="1_g6r3b"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_3edh2"]
+radius = 0.8
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yym2r"]
+albedo_color = Color(0.58297527, 0, 0.08945223, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_yym2r"]
+radius = 0.15
+height = 0.3
+
+[node name="Flor" type="Area3D" unique_id=327480338]
+script = ExtResource("1_g6r3b")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1944207187]
+shape = SubResource("SphereShape3D_3edh2")
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1696056697]
+material_override = SubResource("StandardMaterial3D_yym2r")
+mesh = SubResource("SphereMesh_yym2r")
