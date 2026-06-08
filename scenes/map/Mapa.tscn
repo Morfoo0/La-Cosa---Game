@@ -1,19 +1,43 @@
 [gd_scene format=3 uid="uid://cwoac4pyj8h5j"]
 
+[ext_resource type="Script" uid="uid://c07gjcaeq5fxj" path="res://scripts/map/dark_zone.gd" id="1_m36na"]
+
 [sub_resource type="BoxShape3D" id="BoxShape3D_ggasd"]
 size = Vector3(20, 1, 20)
 
 [sub_resource type="BoxMesh" id="BoxMesh_m36na"]
 size = Vector3(20, 1, 20)
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_m36na"]
+size = Vector3(20, 3, 20)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_nwxtt"]
+size = Vector3(20, 3, 20)
+
 [node name="Mapa" type="Node3D" unique_id=1289574261]
 
 [node name="piso" type="StaticBody3D" parent="." unique_id=1212215596]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="piso" unique_id=493981698]
+transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 0, 0, 0)
 shape = SubResource("BoxShape3D_ggasd")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="piso" unique_id=32475510]
+transform = Transform3D(15, 0, 0, 0, 15, 0, 0, 0, 15, 0, 0, 0)
 mesh = SubResource("BoxMesh_m36na")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=28617566]
+
+[node name="ZonaOscura1" type="Area3D" parent="." unique_id=2053809610]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40, 0, 30)
+script = ExtResource("1_m36na")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ZonaOscura1" unique_id=1777668939]
+shape = SubResource("BoxShape3D_m36na")
+
+[node name="ZonaOscura2" type="Area3D" parent="." unique_id=403835233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -50, 0, -35)
+script = ExtResource("1_m36na")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ZonaOscura2" unique_id=152014238]
+shape = SubResource("BoxShape3D_nwxtt")

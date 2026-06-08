@@ -15,6 +15,11 @@ run/main_scene="uid://l6dq6cpr4o5w"
 config/features=PackedStringArray("4.6", "Mobile")
 config/icon="res://icon.svg"
 
+[autoload]
+
+ParanoiaSystem="*uid://bytr6cdw2c77m"
+GameManager="*res://systems/inventario/game_manager.gd"
+
 [input]
 
 move_forward={

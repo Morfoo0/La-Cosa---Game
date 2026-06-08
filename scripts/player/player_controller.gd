@@ -32,8 +32,9 @@ var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var target_rotation_x := 0.0
 
 func _ready():
+	
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
-
+	add_to_group("player")
 	original_camera_position = camera_pivot.position
 
 # INPUT
@@ -50,9 +51,10 @@ func _input(event):
 # Físicas
 
 func _physics_process(delta):
-
+	
+	
 	# GRAVEDAD
-
+	
 	if not is_on_floor():
 		velocity.y -= gravity * delta
 
@@ -85,7 +87,8 @@ func _physics_process(delta):
 		target_rotation_x,
 		delta * camera_smoothness
 	)
-
+	ParanoiaSystem.set_moving(input_dir.length() > 0 and is_on_floor())
+	
 	# HEAD BOB + pasos sincronizados
 	
 	var is_moving = input_dir.length() > 0 and is_on_floor()

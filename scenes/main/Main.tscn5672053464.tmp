@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://l6dq6cpr4o5w"]
+
+[ext_resource type="PackedScene" uid="uid://cwe7owmorcybi" path="res://scenes/player/Player.tscn" id="1_u1xfj"]
+[ext_resource type="PackedScene" uid="uid://cwoac4pyj8h5j" path="res://scenes/map/Mapa.tscn" id="2_nha0i"]
+
+[node name="Main" type="Node3D" unique_id=474701118]
+
+[node name="Mapa" parent="." unique_id=1289574261 instance=ExtResource("2_nha0i")]
+
+[node name="Player" parent="." unique_id=655833122 instance=ExtResource("1_u1xfj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
