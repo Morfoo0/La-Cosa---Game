@@ -6,6 +6,8 @@
 radius = 0.3
 height = 1.6
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_wr5hl"]
+
 [node name="Player" type="CharacterBody3D" unique_id=655833122]
 script = ExtResource("1_wr5hl")
 
@@ -22,3 +24,8 @@ shape = SubResource("CapsuleShape3D_4kuee")
 [node name="HeadBob" type="Node3D" parent="." unique_id=1435444372]
 
 [node name="StepAudio" type="AudioStreamPlayer3D" parent="." unique_id=792422396]
+
+[node name="Interaction_Area" type="Area3D" parent="." unique_id=164488979]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interaction_Area" unique_id=23442381]
+shape = SubResource("BoxShape3D_wr5hl")

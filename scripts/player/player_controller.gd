@@ -30,12 +30,23 @@ var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 @onready var step_audio: AudioStreamPlayer3D = $StepAudio
 
 var target_rotation_x := 0.0
+var escondido := false
+var esconder_offset := 0.0
 
 func _ready():
 	
 	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	add_to_group("player")
 	original_camera_position = camera_pivot.position
+
+func toggle_esconder():
+	escondido = not escondido
+	if escondido:
+		add_to_group("hiding")
+		esconder_offset = -0.7
+	else:
+		remove_from_group("hiding")
+		esconder_offset = 0.0
 
 # INPUT
 
@@ -104,16 +115,22 @@ func _physics_process(delta):
 			0
 		)
 
-		camera_pivot.position = original_camera_position + bob_offset
+		camera_pivot.position = original_camera_position + bob_offset + Vector3(0, esconder_offset, 0)
 	else:
 		# Reset importante para evitar pasos fantasma
 		step_phase = 0
 		bob_time = 0.0
 
+		var target_pos = original_camera_position + Vector3(0, esconder_offset, 0)
 		camera_pivot.position = camera_pivot.position.lerp(
-			original_camera_position,
+			target_pos,
 			delta * 5.0
 		)
+
+	# NO MOVERSE mientras escondido
+	if escondido:
+		velocity.x = 0
+		velocity.z = 0
 
 # Lógica de los pasos
 

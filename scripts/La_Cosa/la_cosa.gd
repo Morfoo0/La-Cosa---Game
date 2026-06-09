@@ -252,6 +252,8 @@ func _check_caught_player():
 		_change_state(State.HIDDEN)
 
 func _can_see_player() -> bool:
+	if player.is_in_group("hiding"):
+		return false
 	var dist = global_position.distance_to(player.global_position)
 	if dist > view_distance:
 		return false

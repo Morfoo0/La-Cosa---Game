@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://dw0kgjxpt8xxs"]
+
+[ext_resource type="Script" path="res://scripts/ui/victoria_ui.gd" id="1_abc"]
+
+[node name="Victoria" type="CanvasLayer" unique_id=831296328]
+script = ExtResource("1_abc")
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1102663203]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8509804)
+mouse_filter = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=968243199]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -80.0
+offset_right = 150.0
+offset_bottom = 80.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="has_escapado" type="Label" parent="ColorRect/VBoxContainer" unique_id=1954001460]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "¡HAS ESCAPADO!"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="ColorRect/VBoxContainer" unique_id=1474121493]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "Recolectaste todas las flores"
+horizontal_alignment = 1
+
+[node name="Continuar" type="Button" parent="ColorRect/VBoxContainer" unique_id=2116238813]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+text = "CONTINUAR"

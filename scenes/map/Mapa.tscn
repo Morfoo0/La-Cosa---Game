@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://c07gjcaeq5fxj" path="res://scripts/map/dark_zone.gd" id="1_m36na"]
 [ext_resource type="PackedScene" uid="uid://cbhg4vv2koxqx" path="res://scenes/map/Flor.tscn" id="2_yhfnf"]
 [ext_resource type="PackedScene" uid="uid://cine22n65mmuc" path="res://scenes/map/Altar.tscn" id="3_srt4g"]
+[ext_resource type="PackedScene" uid="uid://kjky5fdwmuie" path="res://scenes/objetos/HidingSpot.tscn" id="4_joqy2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ggasd"]
 size = Vector3(20, 1, 20)
@@ -81,3 +82,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2669697, 5.8045816, 16.128
 
 [node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1655063946]
 navigation_mesh = SubResource("NavigationMesh_k71q1")
+
+[node name="HidingSpot" parent="." unique_id=1312223082 instance=ExtResource("4_joqy2")]

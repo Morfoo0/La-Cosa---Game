@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://kjky5fdwmuie"]
+
+[ext_resource type="Script" path="res://scripts/objetos/hiding_spot.gd" id="1_3gols"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_2hs5c"]
+
+[node name="HidingSpot" type="Area3D" unique_id=1312223082]
+monitoring = true
+collision_mask = 1
+script = ExtResource("1_3gols")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1046810206]
+shape = SubResource("BoxShape3D_2hs5c")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1441141432]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=28871650]
