@@ -4,6 +4,14 @@
 [ext_resource type="PackedScene" uid="uid://cbhg4vv2koxqx" path="res://scenes/map/Flor.tscn" id="2_yhfnf"]
 [ext_resource type="PackedScene" uid="uid://cine22n65mmuc" path="res://scenes/map/Altar.tscn" id="3_srt4g"]
 [ext_resource type="PackedScene" uid="uid://kjky5fdwmuie" path="res://scenes/objetos/HidingSpot.tscn" id="4_joqy2"]
+[ext_resource type="PackedScene" uid="uid://e8v8jhkir5xc" path="res://assets/models/Vegetación/Bush.glb" id="5_bush"]
+[ext_resource type="PackedScene" uid="uid://c3ejiodeejbvd" path="res://assets/models/Vegetación/Dead Trees.glb" id="7_deadtree"]
+[ext_resource type="PackedScene" uid="uid://bmakv8f5cxjjh" path="res://assets/models/Estructuras/Grave.glb" id="8_grave"]
+[ext_resource type="PackedScene" uid="uid://dbycgr2ut18wu" path="res://assets/models/Estructuras/Damaged Grave.glb" id="9_damaged"]
+[ext_resource type="PackedScene" uid="uid://bh2bvcijqxd43" path="res://assets/models/Estructuras/Gravestone 4.glb" id="10_stone"]
+[ext_resource type="PackedScene" uid="uid://ca2fq0ia8h7cw" path="res://assets/models/Decoración/Post With Skull.glb" id="11_skull"]
+[ext_resource type="PackedScene" uid="uid://un6571t6rok6" path="res://assets/models/Decoración/Tree Dead Large Deco.glb" id="12_largetree"]
+[ext_resource type="PackedScene" uid="uid://df5pt3a0cyy4s" path="res://assets/models/Decoración/Tree Dead Large Deco (1).glb" id="13_largetree2"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ggasd"]
 size = Vector3(20, 1, 20)
@@ -84,3 +92,117 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2669697, 5.8045816, 16.128
 navigation_mesh = SubResource("NavigationMesh_k71q1")
 
 [node name="HidingSpot" parent="." unique_id=1312223082 instance=ExtResource("4_joqy2")]
+
+[node name="DeadTree1" parent="." unique_id=1556857544 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.1709623, 0, -2.0704885, 0, 3, 0, 2.0704885, 0, 2.1709623, -117.42172, 7.5, 6.103775)
+
+[node name="DeadTree2" parent="." unique_id=2037071326 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -80, 7.5, -60)
+
+[node name="DeadTree3" parent="." unique_id=1014215220 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.0379398, 0, -2.2015452, 0, 3, 0, 2.2015452, 0, 2.0379398, 51.508827, 7.5, -93.450226)
+
+[node name="DeadTree4" parent="." unique_id=532594324 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -120, 7.5, -50)
+
+[node name="DeadTree5" parent="." unique_id=1149035941 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.367227, 0, 0.8038879, 0, 2.5, 0, -0.8038879, 0, 2.367227, 25.795845, 7.5, 94.79109)
+
+[node name="LargeDead1" parent="." unique_id=771607607 instance=ExtResource("12_largetree")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 55, 7.5, 40)
+
+[node name="LargeDead2" parent="." unique_id=628546434 instance=ExtResource("12_largetree")]
+transform = Transform3D(1.8, 0, 0, 0, 1.8, 0, 0, 0, 1.8, -65, 7.5, -45)
+
+[node name="LargeDead3" parent="." unique_id=492016543 instance=ExtResource("13_largetree2")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -100, 7.5, 60)
+
+[node name="DeadTree6" parent="." unique_id=1394226386 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -140, 7.5, -120)
+
+[node name="DeadTree7" parent="." unique_id=2142528714 instance=ExtResource("7_deadtree")]
+transform = Transform3D(0.40280533, 0, 1.9590173, 0, 2, 0, -1.9590173, 0, 0.40280533, -129.32947, 7.5, 37.960373)
+
+[node name="DeadTree8" parent="." unique_id=2123436400 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2.1769307, 0, -0.742275, 0, 2.3, 0, 0.742275, 0, 2.1769307, 7.328411, 7.5, 107.7854)
+
+[node name="DeadTree9" parent="." unique_id=1818248540 instance=ExtResource("7_deadtree")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -135, 7.5, 110)
+
+[node name="DeadTree10" parent="." unique_id=579744710 instance=ExtResource("7_deadtree")]
+transform = Transform3D(0.24534684, 0, -2.4879317, 0, 2.5, 0, 2.4879317, 0, 0.24534684, -17.563671, 7.5, 20.92012)
+
+[node name="LargeDead4" parent="." unique_id=1381252599 instance=ExtResource("12_largetree")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -50, 7.5, -110)
+
+[node name="LargeDead5" parent="." unique_id=1968509213 instance=ExtResource("13_largetree2")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, 110, 7.5, -50)
+
+[node name="Bush2" parent="." unique_id=916346762 instance=ExtResource("5_bush")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -30, 7.5, 40)
+
+[node name="Bush3" parent="." unique_id=1107655102 instance=ExtResource("5_bush")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 50, 7.5, -20)
+
+[node name="Bush4" parent="." unique_id=181723645 instance=ExtResource("5_bush")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -60, 7.5, 10)
+
+[node name="Bush5" parent="." unique_id=411006815 instance=ExtResource("5_bush")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 125.70242, 7.5, 80)
+
+[node name="Bush6" parent="." unique_id=1399057941 instance=ExtResource("5_bush")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -100, 7.5, -80)
+
+[node name="Bush7" parent="." unique_id=1783258601 instance=ExtResource("5_bush")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, 70, 7.5, -70)
+
+[node name="Bush8" parent="." unique_id=1177032018 instance=ExtResource("5_bush")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, -10, 7.5, -110)
+
+[node name="Bush9" parent="." unique_id=588962347 instance=ExtResource("5_bush")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -70, 7.5, 110)
+
+[node name="Bush10" parent="." unique_id=1008432791 instance=ExtResource("5_bush")]
+transform = Transform3D(5.4, 0, -5.8, 0, 8, 0, 5.8, 0, 5.4, 70.79752, 7.5, -43.17154)
+
+[node name="Grave2" parent="." unique_id=1112849153 instance=ExtResource("8_grave")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 5, 7.5, 20)
+
+[node name="Grave3" parent="." unique_id=1995095823 instance=ExtResource("8_grave")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -15, 7.5, 30)
+
+[node name="Grave4" parent="." unique_id=1944446330 instance=ExtResource("8_grave")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 15, 7.5, 35)
+
+[node name="Damaged1" parent="." unique_id=645432297 instance=ExtResource("9_damaged")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 45, 7.5, 35)
+
+[node name="Damaged2" parent="." unique_id=633741351 instance=ExtResource("9_damaged")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -55, 7.5, -40)
+
+[node name="Damaged3" parent="." unique_id=876883990 instance=ExtResource("9_damaged")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, -45, 7.5, -25)
+
+[node name="Stone1" parent="." unique_id=4423777 instance=ExtResource("10_stone")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, -8, 7.5, 10)
+
+[node name="Stone2" parent="." unique_id=863347521 instance=ExtResource("10_stone")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, 10, 7.5, 15)
+
+[node name="Stone3" parent="." unique_id=1787180517 instance=ExtResource("10_stone")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 50, 7.5, -40)
+
+[node name="SkullPost2" parent="." unique_id=754638401 instance=ExtResource("11_skull")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 40, 7.5, 35)
+
+[node name="SkullPost3" parent="." unique_id=381778536 instance=ExtResource("11_skull")]
+transform = Transform3D(1.2, 0, 0, 0, 1.2, 0, 0, 0, 1.2, -80, 7.5, -60)
+
+[node name="SkullPost4" parent="." unique_id=712665553 instance=ExtResource("11_skull")]
+transform = Transform3D(1.3, 0, 0, 0, 1.3, 0, 0, 0, 1.3, 70, 7.5, 60)
+
+[node name="Bush11" parent="." unique_id=1356131610 instance=ExtResource("5_bush")]
+transform = Transform3D(7, 0, 0, 0, 7, 0, 0, 0, 7, -40, 7.5, -90)
+
+[node name="Bush12" parent="." unique_id=272356217 instance=ExtResource("5_bush")]
+transform = Transform3D(8, 0, 0, 0, 8, 0, 0, 0, 8, 95, 7.5, 25)

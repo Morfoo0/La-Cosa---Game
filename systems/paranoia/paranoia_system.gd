@@ -13,11 +13,11 @@ var paranoia := 0.0:
 
 var current_threshold := Threshold.CALM
 
-var decay_rate := 0.02
-var dark_areas_mult := 0.3
-var movement_mult := 0.05
-var monster_sight_mult := 0.5
-var time_mult := 0.008
+var decay_rate := 0.001
+var dark_areas_mult := 0.008
+var movement_mult := 0.0005
+var monster_sight_mult := 0.002
+var time_mult := 0.001
 
 var dark_zone_count := 0
 var is_moving := false
