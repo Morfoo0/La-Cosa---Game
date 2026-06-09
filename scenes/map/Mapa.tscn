@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cwoac4pyj8h5j"]
 
 [ext_resource type="Script" uid="uid://c07gjcaeq5fxj" path="res://scripts/map/dark_zone.gd" id="1_m36na"]
-[ext_resource type="PackedScene" path="res://scenes/map/Flor.tscn" id="2_yhfnf"]
+[ext_resource type="PackedScene" uid="uid://cbhg4vv2koxqx" path="res://scenes/map/Flor.tscn" id="2_yhfnf"]
+[ext_resource type="PackedScene" uid="uid://cine22n65mmuc" path="res://scenes/map/Altar.tscn" id="3_srt4g"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_ggasd"]
 size = Vector3(20, 1, 20)
@@ -14,8 +15,6 @@ size = Vector3(20, 3, 20)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nwxtt"]
 size = Vector3(20, 3, 20)
-
-
 
 [node name="Mapa" type="Node3D" unique_id=1289574261]
 
@@ -45,17 +44,35 @@ script = ExtResource("1_m36na")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="ZonaOscura2" unique_id=152014238]
 shape = SubResource("BoxShape3D_nwxtt")
 
-[node name="Flor" parent="." instance=ExtResource("2_yhfnf")]
+[node name="Flor" parent="." unique_id=1321509871 instance=ExtResource("2_yhfnf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 55)
 
-[node name="Flor2" parent="." instance=ExtResource("2_yhfnf")]
+[node name="Flor2" parent="." unique_id=2134922698 instance=ExtResource("2_yhfnf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 7.5, 45)
 
-[node name="Flor3" parent="." instance=ExtResource("2_yhfnf")]
+[node name="Flor3" parent="." unique_id=905386037 instance=ExtResource("2_yhfnf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30, 7.5, -70)
 
-[node name="Flor4" parent="." instance=ExtResource("2_yhfnf")]
+[node name="Flor4" parent="." unique_id=930290543 instance=ExtResource("2_yhfnf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -35, 7.5, -55)
 
-[node name="Flor5" parent="." instance=ExtResource("2_yhfnf")]
+[node name="Flor5" parent="." unique_id=269135379 instance=ExtResource("2_yhfnf")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -75, 7.5, -15)
+
+[node name="Flor6" parent="." unique_id=119271528 instance=ExtResource("2_yhfnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15, 7.5, -90)
+
+[node name="Flor7" parent="." unique_id=1003266719 instance=ExtResource("2_yhfnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55, 7.5, 70)
+
+[node name="Flor8" parent="." unique_id=89454113 instance=ExtResource("2_yhfnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80, 7.5, -45)
+
+[node name="Flor9" parent="." unique_id=153477860 instance=ExtResource("2_yhfnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -90, 7.5, -80)
+
+[node name="Flor10" parent="." unique_id=2081428580 instance=ExtResource("2_yhfnf")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 7.5, 20)
+
+[node name="Altar" parent="." unique_id=120529090 instance=ExtResource("3_srt4g")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2669697, 5.8045816, 16.128479)

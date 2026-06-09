@@ -10,5 +10,5 @@ func _al_tocar(body):
 		return
 	if body.is_in_group("player"):
 		recogida = true
-		print("Flor recogida!")
+		GameManager.recolectar_flor()
 		queue_free()
