@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://px3bpxt44qmo"]
+
+[ext_resource type="Script" uid="uid://cgjqp11arrofi" path="res://scripts/La_Cosa/la_cosa.gd" id="1_3gols"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xjo86"]
+albedo_color = Color(0.16470589, 0.101960786, 0.101960786, 1)
+roughness = 0.8
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_3gols"]
+radius = 0.4
+height = 1.2
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7l53m"]
+albedo_color = Color(0.101960786, 0.039215688, 0.039215688, 1)
+
+[sub_resource type="SphereMesh" id="SphereMesh_sj64f"]
+radius = 0.2
+height = 0.4
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6cita"]
+albedo_color = Color(0.16470589, 0.101960786, 0.101960786, 1)
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_e2o0x"]
+radius = 0.08
+height = 0.8
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iccbd"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_5anux"]
+radius = 15.0
+
+[node name="LaCosa" type="CharacterBody3D" unique_id=1032338463]
+collision_layer = 3
+script = ExtResource("1_3gols")
+
+[node name="Torso" type="MeshInstance3D" parent="." unique_id=853736813]
+transform = Transform3D(-4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_xjo86")
+mesh = SubResource("CapsuleMesh_3gols")
+
+[node name="Cabeza" type="MeshInstance3D" parent="." unique_id=1560091253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+material_override = SubResource("StandardMaterial3D_7l53m")
+mesh = SubResource("SphereMesh_sj64f")
+
+[node name="Brazos" type="MeshInstance3D" parent="." unique_id=114860168]
+transform = Transform3D(0.8660254, -0.5, 0, 0.5, 0.8660254, 0, 0, 0, 1, 0.6, 0.6, 0)
+material_override = SubResource("StandardMaterial3D_6cita")
+mesh = SubResource("CapsuleMesh_e2o0x")
+
+[node name="Brazos2" type="MeshInstance3D" parent="." unique_id=1996612906]
+transform = Transform3D(0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 0, 0, 1, -0.6, 0.6, 0)
+material_override = SubResource("StandardMaterial3D_6cita")
+mesh = SubResource("CapsuleMesh_e2o0x")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1925391578]
+shape = SubResource("CapsuleShape3D_iccbd")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=247426887]
+
+[node name="RayCast3D" type="RayCast3D" parent="." unique_id=1725347984]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -30)
+target_position = Vector3(0, 0, -30)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=303559947]
+
+[node name="MonsterDetector" type="Area3D" parent="." unique_id=1387177296]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MonsterDetector" unique_id=363338324]
+shape = SubResource("SphereShape3D_5anux")

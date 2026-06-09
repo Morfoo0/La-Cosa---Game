@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://cpay8q262s712"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_12rxx"]
+
+[node name="GameOver" type="CanvasLayer" unique_id=867548818]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=408517976]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.8509804)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=2025386900]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -125.0
+offset_top = -121.0
+offset_right = 125.0
+offset_bottom = 121.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Has Muerto" type="Label" parent="ColorRect/VBoxContainer" unique_id=69387944]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "HAS MUERTO!"
+label_settings = SubResource("LabelSettings_12rxx")
+horizontal_alignment = 1
+
+[node name="Subtexto" type="Label" parent="ColorRect/VBoxContainer" unique_id=1799966681]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "La Cosa te ha atrapado...
+"
+
+[node name="Reintentar" type="Button" parent="ColorRect/VBoxContainer" unique_id=161957103]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+text = "REINTENTAR"
+
+[node name="Salir" type="Button" parent="ColorRect/VBoxContainer" unique_id=930442132]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+text = "SALIR"

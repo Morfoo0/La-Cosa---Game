@@ -16,6 +16,8 @@ size = Vector3(20, 3, 20)
 [sub_resource type="BoxShape3D" id="BoxShape3D_nwxtt"]
 size = Vector3(20, 3, 20)
 
+[sub_resource type="NavigationMesh" id="NavigationMesh_k71q1"]
+
 [node name="Mapa" type="Node3D" unique_id=1289574261]
 
 [node name="piso" type="StaticBody3D" parent="." unique_id=1212215596]
@@ -76,3 +78,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 7.5, 20)
 
 [node name="Altar" parent="." unique_id=120529090 instance=ExtResource("3_srt4g")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2669697, 5.8045816, 16.128479)
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="." unique_id=1655063946]
+navigation_mesh = SubResource("NavigationMesh_k71q1")

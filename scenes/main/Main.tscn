@@ -2,10 +2,18 @@
 
 [ext_resource type="PackedScene" uid="uid://cwe7owmorcybi" path="res://scenes/player/Player.tscn" id="1_u1xfj"]
 [ext_resource type="PackedScene" uid="uid://cwoac4pyj8h5j" path="res://scenes/map/Mapa.tscn" id="2_nha0i"]
+[ext_resource type="PackedScene" uid="uid://cpay8q262s712" path="res://scenes/ui/GameOver.tscn" id="3_q24mn"]
+[ext_resource type="Script" uid="uid://cve685ld6rffv" path="res://scripts/ui/game_over_ui.gd" id="4_gyg6b"]
+[ext_resource type="PackedScene" uid="uid://px3bpxt44qmo" path="res://scenes/La_Cosa/La_Cosa.tscn" id="5_dc040"]
 
 [node name="Main" type="Node3D" unique_id=474701118]
 
 [node name="Mapa" parent="." unique_id=1289574261 instance=ExtResource("2_nha0i")]
 
 [node name="Player" parent="." unique_id=655833122 instance=ExtResource("1_u1xfj")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 49.471725, 60.435555)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 60.436)
+
+[node name="GameOver" parent="." unique_id=867548818 instance=ExtResource("3_q24mn")]
+script = ExtResource("4_gyg6b")
+
+[node name="LaCosa" parent="." unique_id=1032338463 instance=ExtResource("5_dc040")]
