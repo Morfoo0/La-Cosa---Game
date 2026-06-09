@@ -17,7 +17,7 @@ var decay_rate := 0.02
 var dark_areas_mult := 0.3
 var movement_mult := 0.05
 var monster_sight_mult := 0.5
-var time_mult := 0.0008
+var time_mult := 0.008
 
 var dark_zone_count := 0
 var is_moving := false

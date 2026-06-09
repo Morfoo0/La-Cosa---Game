@@ -247,7 +247,7 @@ func _check_caught_player():
 	var flat_dist = Vector2(global_position.x, global_position.z).distance_to(
 		Vector2(player.global_position.x, player.global_position.z)
 	)
-	if flat_dist < 2.0:
+	if flat_dist < 0.8:
 		game_over.emit()
 		_change_state(State.HIDDEN)
 

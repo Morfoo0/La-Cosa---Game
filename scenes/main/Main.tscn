@@ -5,6 +5,8 @@
 [ext_resource type="PackedScene" uid="uid://cpay8q262s712" path="res://scenes/ui/GameOver.tscn" id="3_q24mn"]
 [ext_resource type="Script" uid="uid://cve685ld6rffv" path="res://scripts/ui/game_over_ui.gd" id="4_gyg6b"]
 [ext_resource type="PackedScene" uid="uid://px3bpxt44qmo" path="res://scenes/La_Cosa/La_Cosa.tscn" id="5_dc040"]
+[ext_resource type="PackedScene" uid="uid://84qi3rshd6ub" path="res://scenes/ui/HUD.tscn" id="6_1rhdn"]
+[ext_resource type="Script" uid="uid://dixykjkbkvg8d" path="res://scripts/ui/hud.gd" id="7_sjxhf"]
 
 [node name="Main" type="Node3D" unique_id=474701118]
 
@@ -17,3 +19,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.5, 60.436)
 script = ExtResource("4_gyg6b")
 
 [node name="LaCosa" parent="." unique_id=1032338463 instance=ExtResource("5_dc040")]
+
+[node name="Hud" parent="." unique_id=647457362 instance=ExtResource("6_1rhdn")]
+script = ExtResource("7_sjxhf")
